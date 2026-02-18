@@ -22,7 +22,7 @@ The plugin works in **any repository** that has a minimal Factory layout. You do
 See [SETUP.md](SETUP.md) for a step-by-step checklist.
 
 ## Installation
-
+- ONLY possible when live in the marketplace (not yet live)
 - **From Cursor Marketplace**: Search for **Harmony Factory** and install. (After the plugin is published; see [PUBLISHING.md](PUBLISHING.md) for submission.)
 - **Local / development**: Install or link the plugin from this directory (per Cursor’s local plugin instructions).
 
