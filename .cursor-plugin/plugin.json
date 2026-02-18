@@ -1,0 +1,16 @@
+{
+  "name": "harmony-factory",
+  "displayName": "Harmony Factory",
+  "version": "1.0.0",
+  "description": "Run the Harmony Factory Multi-Agent pipeline from Cursor: knowledge lint, Stage A dispatch, planning-only (A→I2) and execution-enabled (A→I2→POST_GATE) runs. Enforces blueprint read order, gate contract, and handoff template. Standalone: use with public Factory Starter Kit and blueprint in this repo; no private repo access.",
+  "author": { "name": "Harmony", "email": "" },
+  "homepage": "https://github.com/EduardoRemedios/harmony-factory-plugin",
+  "repository": "https://github.com/EduardoRemedios/harmony-factory-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["harmony", "factory", "multi-agent", "orchestration", "blueprint", "cursor-plugin", "marketplace"],
+  "category": "developer-tools",
+  "tags": ["workflows", "automation", "quality", "agent-orchestration"],
+  "skills": "./skills/",
+  "rules": "./rules/"
+}

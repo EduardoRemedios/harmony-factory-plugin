@@ -1,0 +1,19 @@
+---
+description: When working on Factory runs or AgentArchitecture, follow the blueprint read order, knowledge lint before Stage A, handoff contract, and fail-closed guardrails.
+alwaysApply: false
+globs: ["docs/Factory/**", "docs/Factory/runs/**"]
+---
+
+# Factory Blueprint context
+
+When the user asks to run or modify Factory pipeline stages, runs, or AgentArchitecture docs:
+
+1. **Read order** (mandatory): project state and roadmap (e.g. docs/PROJECT_STATE.md, docs/ROADMAP.md or the project’s equivalents) → docs/Factory/ORCHESTRATION.md → docs/Factory/SCRATCHPAD.md (Active Pitfalls only) → docs/Factory/ProductOwner/PO_PROCESS.md if PO briefs; then docs/Factory/AgentArchitecture/ (README, STAGE_AGENT_MAP, MODEL_ROUTING_POLICY, GATE_ENFORCEMENT_CONTRACT, METRICS_BASELINE, PHASED_ROLLOUT).
+
+2. **Pre–Stage A**: Run `bash scripts/knowledge_lint.sh` and persist output to `docs/Factory/runs/<RUN_ID>/KNOWLEDGE_LINT.txt`. Do not start Stage A until the script passes and the artifact exists in run root.
+
+3. **Handoff contract**: Every stage handoff must include Model tier used, Contradiction status, Applicable hard rules (per HANDOFF_STAGE_TEMPLATE and GATE_ENFORCEMENT_CONTRACT).
+
+4. **Guardrails**: Preserve fail-closed behavior for regulated/consequential actions; do not expand scope implicitly; keep schema-locked boundaries; keep deterministic ordering and evidence-chain integrity in reports.
+
+5. **Stage dispatch**: Use the dispatch prompts under docs/Factory/AgentArchitecture/ (STAGE_A_DISPATCH_PROMPT, STAGE_B/C/D_DISPATCH_PROMPT) and enforce entry/exit gates and policy-violation halt conditions per GATE_ENFORCEMENT_CONTRACT.
